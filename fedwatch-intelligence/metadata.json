@@ -1,0 +1,6 @@
+{
+  "name": "FedWatch Intelligence",
+  "description": "Institutional Economic Intelligence terminal and Blogger XML theme builder for macroeconomic calendars, Federal Reserve monitoring, surprise analysis, and forecast tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
